@@ -8,11 +8,19 @@ data={"Name":["Tom","nick","krish","jack"],
 
 df=pd.DataFrame(data)
 print("Dataframe created successfully.")
-#add new row to the dataframe
+#add new row to the dataframe for v2
 
 new_row = {"Name": "Sara", "Age": 22, "city": "Tokyo"}
 df = df._append(new_row, ignore_index=True)
 print("New row added successfully.")
+
+#adding new row for v3
+new_row_v3 = {"Name": "Liam", "Age": 23, "city": "Sydney"}
+df = df._append(new_row_v3, ignore_index=True)
+print("Another new row added successfully.")  
+
+
+
 
 data_dir = "data"
 os.makedirs(data_dir, exist_ok=True)
